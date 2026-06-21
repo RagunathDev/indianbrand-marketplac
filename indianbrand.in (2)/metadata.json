@@ -1,0 +1,6 @@
+{
+  "name": "IndianBrand.in",
+  "description": "Premium Indian brands, products, and manufacturers ecommerce marketplace, featuring adaptive search, custom variants, and dedicated customer, seller, and admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
